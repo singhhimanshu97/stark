@@ -1,0 +1,38 @@
+{
+  "class-1": {
+    "science": {
+      "chapter-1": { "pdfPath": "", "fileName": "" },
+      "chapter-2": { "pdfPath": "", "fileName": "" },
+      "chapter-3": { "pdfPath": "", "fileName": "" }
+    },
+    "maths": {
+      "chapter-1": { "pdfPath": "", "fileName": "" },
+      "chapter-2": { "pdfPath": "", "fileName": "" },
+      "chapter-3": { "pdfPath": "", "fileName": "" }
+    }
+  },
+  "class-2": {
+    "science": {
+      "chapter-1": { "pdfPath": "", "fileName": "" },
+      "chapter-2": { "pdfPath": "", "fileName": "" },
+      "chapter-3": { "pdfPath": "", "fileName": "" }
+    },
+    "maths": {
+      "chapter-1": { "pdfPath": "", "fileName": "" },
+      "chapter-2": { "pdfPath": "", "fileName": "" },
+      "chapter-3": { "pdfPath": "", "fileName": "" }
+    }
+  },
+  "class-3": {
+    "science": {
+      "chapter-1": { "pdfPath": "", "fileName": "" },
+      "chapter-2": { "pdfPath": "", "fileName": "" },
+      "chapter-3": { "pdfPath": "", "fileName": "" }
+    },
+    "maths": {
+      "chapter-1": { "pdfPath": "", "fileName": "" },
+      "chapter-2": { "pdfPath": "", "fileName": "" },
+      "chapter-3": { "pdfPath": "", "fileName": "" }
+    }
+  }
+}
